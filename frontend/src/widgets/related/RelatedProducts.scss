@@ -1,0 +1,24 @@
+.product-card__heading {
+  text-align: center;
+  margin-top: 64px;
+  font-weight: 800;
+  font-size: 48px;
+  line-height: 100%;
+  font-family: "Integral CF", "Satoshi", sans-serif;
+}
+
+.product-card__list {
+  display: flex;
+  justify-content: center;
+  margin-top: 55px;
+  gap: 20px;
+}
+
+.product-card__message {
+  margin-top: 40px;
+  padding: 32px 0;
+  color: #00000099;
+  font-size: 16px;
+  line-height: 22px;
+  text-align: center;
+}

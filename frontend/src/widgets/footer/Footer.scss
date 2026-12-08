@@ -1,0 +1,151 @@
+.footer {
+  height: 589px;
+  display: flex;
+  justify-content: center;
+
+  &__tablet {
+    display: flex;
+    justify-content: space-between;
+    width: 1240px;
+    height: 180px;
+    padding: 36px 64px;
+    background-color: #000000;
+    border-radius: 20px;
+    margin-top: 80px;
+
+    h5 {
+      width: 600px;
+      height: 94px;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 40px;
+      line-height: 45px;
+      font-family: "Integral CF", "Satoshi", sans-serif;
+    }
+  }
+
+  &__form {
+    width: 349px;
+    height: 108px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__email {
+    width: 349px;
+    height: 48px;
+    padding: 12px 16px;
+    border-radius: 62px;
+    padding-left: 52px;
+  }
+
+  &__Subscribe {
+    width: 349px;
+    height: 48px;
+    padding: 12px 16px;
+    border-radius: 62px;
+    margin-top: 14px;
+  }
+
+  &__letter {
+    width: 20px;
+    height: 16px;
+    position: absolute;
+    margin-top: 16px;
+    margin-left: 16px;
+  }
+
+  &__container {
+    width: 100%;
+    height: 499px;
+    background-color: #f0f0f0;
+    margin-top: 170px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: absolute;
+    z-index: -1;
+  }
+
+  &__container-information {
+    width: 1240px;
+    height: 177px;
+    display: flex;
+    justify-content: center;
+    margin-top: 140px;
+    gap: 113px;
+  }
+
+  &__information {
+    height: 177px;
+    gap: 26px;
+  }
+
+  &__information-text {
+    h5 {
+      font-weight: 700;
+      font-size: 33px;
+      line-height: 100%;
+      color: #000000;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 22px;
+      margin-top: 25px;
+    }
+  }
+
+  &__container-icons {
+    width: 148px;
+    height: 28px;
+    margin-top: 35px;
+  }
+
+  &__information {
+    h6 {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 18px;
+      letter-spacing: 3px;
+      color: #000000;
+    }
+
+    li {
+      display: flex;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 19px;
+      color: #00000099;
+      margin-top: 20px;
+    }
+  }
+
+  &__container-line {
+    width: 1240px;
+  }
+
+  &__line {
+    width: 1240px;
+    height: 0px;
+    border: 1px solid #0000001a;
+    margin-top: 50px;
+  }
+
+  &__end {
+    height: 30px;
+    display: flex;
+    align-items: flex-start;
+    gap: 640px;
+    margin-bottom: 20px;
+
+    p {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      color: #00000099;
+    }
+  }
+}

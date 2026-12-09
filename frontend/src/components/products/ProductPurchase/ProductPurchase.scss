@@ -1,0 +1,143 @@
+.product__option-title {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  color: #00000099;
+  margin-left: 40px;
+  margin-top: 24px;
+}
+
+.product__separator {
+  width: 590px;
+  border: 1px solid #0000001a;
+  margin-left: 40px;
+  margin-top: 24px;
+}
+
+.product__colors {
+  width: auto;
+  min-height: 37px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+  margin-left: 40px;
+}
+
+.product__color {
+  width: 37px;
+  height: 37px;
+  border: 2px solid #00000033;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+
+  img {
+    width: 16px;
+    height: 16px;
+    display: block;
+    filter: drop-shadow(0 1px 1px #00000066);
+  }
+}
+
+.product__color-kelp {
+  width: 37px;
+  height: 37px;
+  border: 2px solid #4f4631;
+  border-radius: 50%;
+  background-color: #4f4631;
+}
+
+.product__color-hex {
+  width: 37px;
+  height: 37px;
+  border: 2px solid #314f4a;
+  border-radius: 50%;
+  background-color: #314f4a;
+}
+
+.product__color-slate-indigo {
+  width: 37px;
+  height: 37px;
+  border: 2px solid #31344f;
+  border-radius: 50%;
+  background-color: #31344f;
+}
+
+.product__sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 590px;
+  margin-top: 26px;
+  margin-left: 40px;
+}
+
+.product__size {
+  max-width: none;
+  max-height: 46px;
+  padding: 12px 20px;
+  border-radius: 62px;
+  gap: 12px;
+  border: 1px solid #f0f0f0;
+  color: #00000099;
+  background-color: #f0f0f0;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.product__size-selected {
+  max-width: none;
+  max-height: 46px;
+  padding: 12px 20px;
+  border-radius: 62px;
+  border: 1px solid #000000;
+  color: #ffffff;
+  background-color: #000000;
+}
+
+.product__actions {
+  display: flex;
+}
+
+.product__quantity {
+  width: 170px;
+  height: 52px;
+  padding: 16px 20px;
+  border-radius: 62px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f0f0f0;
+  margin-top: 24px;
+  margin-left: 40px;
+}
+
+.product__quantity-button {
+  border: 1px solid #f0f0f0;
+  background-color: transparent;
+
+  &:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+}
+
+.product__quantity-value {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.product__add-to-cart {
+  width: 400px;
+  height: 52px;
+  padding: 16px 54px;
+  gap: 12px;
+  border-radius: 62px;
+  background-color: #000000;
+  color: #ffffff;
+  margin-top: 24px;
+  margin-left: 20px;
+}

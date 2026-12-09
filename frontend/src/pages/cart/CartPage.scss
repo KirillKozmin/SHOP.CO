@@ -1,0 +1,158 @@
+.product {
+  &__header {
+    display: flex;
+    justify-content: center;
+  }
+
+  &-container_line {
+    width: 1240px;
+  }
+
+  &__divider-line {
+    width: 1240px;
+    border: 1px solid #0000001a;
+  }
+}
+
+.breadcrumbs {
+  display: flex;
+  height: 22px;
+  gap: 12px;
+  margin-top: 24px;
+  color: #00000099;
+  align-items: center;
+
+  &__item-current {
+    color: #000000;
+    text-decoration: none;
+  }
+
+  &__arrow {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.cart {
+  display: flex;
+  justify-content: center;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__heading {
+    font-family: "Integral CF", "Satoshi", sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 100%;
+    margin-top: 24px;
+  }
+
+  &__product-summary {
+    display: flex;
+    margin-top: 24px;
+    gap: 20px;
+  }
+
+  &__product {
+    width: 715px;
+    padding: 20px 24px;
+    border: 1px solid #0000001a;
+    gap: 24px;
+    border-radius: 20px;
+  }
+
+  &__summary {
+    width: 505px;
+    padding: 20px 24px;
+    border: 1px solid #0000001a;
+    gap: 24px;
+    border-radius: 20px;
+  }
+
+  &__subtotal {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+  }
+
+  &__discount {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+
+  &__delivery {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+
+  &__total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+
+  &__line {
+    margin-top: 20px;
+    border: 1px solid #0000001a;
+  }
+
+  &__promo {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+
+    input {
+      height: 48px;
+      width: 326px;
+      padding: 12px 16px;
+      background-color: #f0f0f0;
+      border: 1px solid #f0f0f0;
+      border-radius: 62px;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 100%;
+      padding-left: 52px;
+    }
+
+    img {
+      position: absolute;
+      margin-left: 16px;
+      margin-top: 12px;
+      width: 24px;
+      height: 24px;
+    }
+
+    button {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 100%;
+      color: #ffffff;
+      background-color: #000000;
+      border: 1px solid #000000;
+      padding: 12px 16px;
+      border-radius: 62px;
+      width: 119px;
+      height: 48px;
+    }
+  }
+
+  &__btn-order {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 457px;
+    height: 60px;
+    border-radius: 62px;
+    padding: 16px 54px;
+    background-color: #000000;
+    border: 1px solid #000000;
+    color: #FFFFFF;
+    margin-top: 24px;
+  }
+}
